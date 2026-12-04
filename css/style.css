@@ -149,3 +149,73 @@ p {
     max-width: 100%;
     height: auto;
 }
+
+/* Subscription page */
+
+.subscribe-section {
+    max-width: 550px;
+    margin: 60px auto;
+    padding: 30px;
+    text-align: center;
+}
+
+.subscribe-section h1 {
+    font-size: 36px;
+}
+
+.subscribe-section p {
+    line-height: 1.6;
+}
+
+.subscribe-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 30px;
+    text-align: left;
+}
+
+.subscribe-form input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #a5acaf;
+    border-radius: 6px;
+    background-color: #1c1c1c;
+    color: white;
+    font-size: 16px;
+}
+
+.subscribe-form button {
+    padding: 14px;
+    background-color: #a5acaf;
+    color: #111111;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.subscribe-form button:hover {
+    background-color: white;
+}
+
+.subscribe-note {
+    font-size: 13px;
+    color: #a5acaf;
+}
+
+.powered-by {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    color: #a5acaf;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+.powered-by img {
+    height: 17px;
+}
