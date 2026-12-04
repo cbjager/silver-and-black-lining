@@ -1,0 +1,42 @@
+---
+layout: default
+title: Game Recaps
+---
+
+<section class="recaps">
+    <h1>Game Recaps</h1>
+
+    <div class="recap-grid">
+
+        {% for post in site.posts %}
+
+            <article class="recap-card">
+
+                {% if post.image and post.image != "" %}
+                    <img src="{{ post.image | escape }}"
+                         alt="{{ post.title | escape }}">
+                {% endif %}
+
+                <div class="recap-card-content">
+
+                    <p class="post-date">
+                        {{ post.date | date: "%B %d, %Y" }}
+                    </p>
+
+                    <h2>{{ post.title | escape }}</h2>
+
+                    <p>{{ post.summary | escape }}</p>
+
+                    <a class="read-more"
+                       href="{{ post.url | relative_url }}">
+                        Read More →
+                    </a>
+
+                </div>
+
+            </article>
+
+        {% endfor %}
+
+    </div>
+</section>

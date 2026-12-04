@@ -1,0 +1,16 @@
+title: Silver & Black Lining
+description: Weekly Raiders game recaps, reactions, and analysis.
+
+url: "https://cbjager.github.io"
+baseurl: "/silver-and-black-lining"
+
+timezone: America/Denver
+
+permalink: /recaps/:year/:month/:day/:title.html
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
