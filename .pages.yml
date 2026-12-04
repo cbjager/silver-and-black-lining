@@ -1,3 +1,7 @@
+settings:
+  content:
+    merge: true
+
 media:
   input: images/posts
   output: /silver-and-black-lining/images/posts
@@ -31,5 +35,20 @@ content:
 
       - name: body
         label: Article Content
+        type: rich-text
+        required: true
+
+  - name: about
+    label: About
+    type: file
+    path: about.md
+    fields:
+      - name: title
+        label: Page Title
+        type: string
+        required: true
+
+      - name: body
+        label: About Content
         type: rich-text
         required: true
