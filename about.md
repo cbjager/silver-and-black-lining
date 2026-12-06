@@ -21,14 +21,13 @@ My name is Jerrett Dunlap, and I am the founder and writer behind The Silver &am
 
 I have a passion for football, writing, and, of course, the Raiders. Like many members of Raider Nation, I look forward to the day when the Raiders return to their winning ways.
 
-I created this website to combine my passions and provide fellow Raiders fans with honest, educated, and constructive football analysis.
+I created this website to combine my passions and provide fellow Raiders fans with honest, optimistic and constructive football analysis.
 
 I'm not here to tell you how to be a Raiders fan. I'm simply here to share my perspective and start meaningful conversations about the team we love.
 
 ## What You Can Expect
 
 - Weekly Raiders game recaps
-
 - Player and team evaluations
 - NFL Draft and offseason analysis
 - Constructive criticism
