@@ -62,4 +62,4 @@ summary: >-
 
 **Just Win, Baby!**
 
-*The Silver and Black Lining is an independent sports news and opinion website. It is not affiliated with, endorsed by, or sponsored by the Las Vegas Raiders or the National Football League.*
+*The Silver and Black Lining is an independent sports commentary and fan website. It is not affiliated with, endorsed by, or sponsored by the Las Vegas Raiders, the National Football League (NFL), or any of its teams. All third-party trademarks and logos belong to their respective owners.*
