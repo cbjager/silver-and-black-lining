@@ -1,7 +1,7 @@
 ---
 title: "The Good, The Bad and The Ugly: Raiders Bye Week"
 date: 2026-12-05
-image: /silver-and-black-lining/images/posts/Raiders Bye week.png
+image: /images/posts/Raiders Bye week.png
 summary: >-
   The Raiders are undefeated this weekend! In a special bye-week edition of The
   Good, The Bad and The Ugly, we take a lighthearted look at life without
