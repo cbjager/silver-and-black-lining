@@ -1,7 +1,7 @@
 ---
 title: "The Good, The Bad and The Ugly: Raiders vs. Broncos"
 date: 2026-12-03
-image: /silver-and-black-lining/images/posts/Raiders versus Broncos.png
+image: /images/posts/Raiders versus Broncos.png
 summary: >-
   Despite a 38–24 loss to the Denver Broncos, Fernando Mendoza and the Raiders’
   young offensive core gave Raider Nation plenty of reasons to be excited about
