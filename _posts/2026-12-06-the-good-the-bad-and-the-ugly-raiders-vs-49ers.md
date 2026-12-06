@@ -1,7 +1,7 @@
 ---
 title: "The Good, The Bad and The Ugly: Raiders vs. 49ers"
 date: 2026-11-25
-image: /silver-and-black-lining/images/posts/Raiders Versus 49ers.png
+image: /images/posts/Raiders Versus 49ers.png
 summary: >-
   The Raiders struggled to build on their previous victory, falling 38–17 to the
   San Francisco 49ers in a game plagued by missed opportunities and costly
