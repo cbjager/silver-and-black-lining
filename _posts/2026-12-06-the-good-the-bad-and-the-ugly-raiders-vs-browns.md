@@ -1,7 +1,7 @@
 ---
 title: "The Good, The Bad and The Ugly: Raiders vs. Browns"
 date: 2026-12-04
-image: /silver-and-black-lining/images/posts/Raiders versus Browns.png
+image: /images/posts/Raiders versus Browns.png
 summary: >-
   Fernando Mendoza earned his first career win as the Raiders pulled off a
   gritty 16–13 victory over the Cleveland Browns. From a strong defensive
