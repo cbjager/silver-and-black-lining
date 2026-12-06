@@ -1,7 +1,7 @@
 ---
 title: "The Good, The Bad and The Ugly: Raiders vs. Jets"
 date: 2026-11-24
-image: /silver-and-black-lining/images/posts/04ed6b49-faec-40b8-94bb-72bb14af34fc.png
+image: /images/posts/04ed6b49-faec-40b8-94bb-72bb14af34fc.png
 summary: >-
   The Raiders snapped their four-game losing streak with a gritty 38–33 victory
   over the New York Jets. From Kirk Cousins’ impressive dance moves to the
