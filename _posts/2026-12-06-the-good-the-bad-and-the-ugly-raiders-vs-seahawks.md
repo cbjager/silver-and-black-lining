@@ -1,7 +1,7 @@
 ---
 title: "The Good, The Bad and The Ugly: Raiders vs. Seahawks"
 date: 2026-11-30
-image: /silver-and-black-lining/images/posts/Raiders versus Seahawks.png
+image: /images/posts/Raiders versus Seahawks.png
 summary: >-
   The Fernando Mendoza era officially began with a 21–13 loss to the defending
   Super Bowl champion Seattle Seahawks. Despite a frustrating second-half
