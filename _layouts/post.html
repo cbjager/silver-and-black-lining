@@ -22,6 +22,35 @@ layout: default
         {{ content }}
     </div>
 
+    <section class="article-comments" style="margin: 40px 0;">
+
+        <h2>Join the Discussion</h2>
+
+        <p>What do you think, Raider Nation?
+        Let us know in the comments below!</p>
+
+        <div id="disqus_thread"></div>
+
+        <script>
+            var disqus_config = function () {
+                this.page.url = {{ page.url | absolute_url | jsonify }};
+                this.page.identifier = {{ page.id | jsonify }};
+            };
+
+            (function() {
+                var d = document, s = d.createElement('script');
+                s.src = 'https://https-silverandblacklining-com.disqus.com/embed.js';
+                s.setAttribute('data-timestamp', +new Date());
+                (d.head || d.body).appendChild(s);
+            })();
+        </script>
+
+        <noscript>
+            Please enable JavaScript to view the comments.
+        </noscript>
+
+    </section>
+
     <a href="{{ '/recaps.html' | relative_url }}">
         ← Back to Game Recaps
     </a>
