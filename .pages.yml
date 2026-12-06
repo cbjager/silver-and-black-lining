@@ -4,7 +4,7 @@ settings:
 
 media:
   input: images/posts
-  output: /silver-and-black-lining/images/posts
+  output: /images/posts
   categories: [image]
 
 content:
