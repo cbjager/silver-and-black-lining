@@ -1,8 +1,6 @@
 ---
-title: >-
-  BREAKING: Raiders Fan Successfully Sends an Email, Remains Optimistic About
-  the Future
-date: 2026-12-05
+title: "BREAKING: Maybe it worked this time!"
+date: 2026-12-06
 summary: >-
   The Silver & Black Lining attempts its greatest technological achievement yet:
   successfully sending an email. No draft picks were sacrificed in the process.
